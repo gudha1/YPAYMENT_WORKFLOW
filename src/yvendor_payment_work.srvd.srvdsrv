@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vendor Payment'
+define service YVENDOR_PAYMENT_WORK {
+  expose YVENDOR_PAYMENT_N;
+}

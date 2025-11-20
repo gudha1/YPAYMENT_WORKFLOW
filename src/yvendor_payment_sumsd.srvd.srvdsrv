@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vendor Payment Summary'
+define service YVENDOR_PAYMENT_SUMSD {
+  expose YVENDOR_PAY_SUMM;
+}

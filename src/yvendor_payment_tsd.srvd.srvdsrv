@@ -1,0 +1,5 @@
+@EndUserText.label: 'Vendor Payment Table SD'
+define service YVENDOR_PAYMENT_TSD {
+  expose YVENDOR_PAYMENT_T;
+  expose YVENDORPYEMNTROOT_proj as Vendor_pyment;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vendor Payment Fi NON sum'
+define service YVEN_FI_NSUMSD {
+  expose YVENFI_NONSUM;
+}

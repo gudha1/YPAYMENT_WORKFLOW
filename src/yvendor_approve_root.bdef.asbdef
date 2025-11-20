@@ -1,0 +1,56 @@
+managed implementation in class zbp_vendor_approve_root unique;
+strict ( 1 );
+
+define behavior for YVENDOR_APPROVE_ROOT //alias <alias_name>
+persistent table yvendor_approve
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create;
+  update;
+  delete;
+ mapping for yvendor_approve
+    {
+     Companycode               =         companycode                ;
+     Fiscalyear                =         fiscalyear                 ;
+     Plant                     =         plant                      ;
+     Supplier                  =         supplier                   ;
+     Suppliername              =         suppliername               ;
+     Defines                   =         defines                    ;
+     Postingdate               =         postingdate                ;
+     Purchaseordertype         =         purchaseordertype          ;
+     Amountintransactioncurrency =       amountintransactioncurrency;
+     Amountmention             =         amountmention              ;
+     Transactioncurrency       =         transactioncurrency        ;
+     Duecalculationbasedate    =         duecalculationbasedate     ;
+     Paymentterms              =         paymentterms               ;
+     Datemention              =          date_mention               ;
+     Datechange               =          date_change                ;
+     Remarks                   =         remarks                    ;
+     Approve                    =        approve                   ;
+
+
+
+
+
+
+
+//      Amountintransactioncurrency = amountintransactioncurrency;
+//      Approve                     = approve;
+//      Companycode                 = companycode;
+//      DateChange                  = date_change;
+//      DateMention                 = date_mention;
+//      Defines                     = defines;
+//      Duecalculationbasedate      = duecalculationbasedate;
+//      Fiscalyear                  = fiscalyear;
+//      Paymentterms                = paymentterms;
+//      Plant                       = plant;
+//      Postingdate                 = postingdate;
+//      Purchaseordertype           = purchaseordertype;
+//      Remarks                     = remarks;
+//      Supplier                    = supplier;
+//      Suppliername                = suppliername;
+//      Transactioncurrency         = transactioncurrency;
+    }
+ }

@@ -1,0 +1,8 @@
+@EndUserText.label: 'supplier f4'
+define service Zsupplier_f4_ser {
+  expose ZSUPLLIER_F4;
+  expose ZProfit_center_f4;
+  expose zbusinesspl_f4;
+  expose zsupplier_group_f4;
+  expose YCOMPANY_CODE;
+}

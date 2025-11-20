@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vendor Payment Non Msme sum sd'
+define service YVEN_N_SUMSD {
+  expose YVEN_pay_nonsum;
+}

@@ -1,0 +1,5 @@
+@MappingRole: true
+define role YI_PaymentTermsTmg {
+  grant select on YI_PaymentTermsTmg
+  where ( ) = ASPECT pfcg_auth ( 'S_TABU_NAM', ACTVT = '03', TABLE = 'YI_PAYMENTTERMSTMG' );
+}

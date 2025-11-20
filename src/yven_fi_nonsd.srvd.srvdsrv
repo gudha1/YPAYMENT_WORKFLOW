@@ -1,0 +1,7 @@
+@EndUserText.label: 'Vendor Payment Fi NON'
+define service YVEN_FI_NONSD {
+  expose YVENDOR_PAY_FI_NONMSME_new;
+  expose zsupplier_sum1;
+  expose zsupplier_sum2;
+  expose zsupplier_sum3;
+}

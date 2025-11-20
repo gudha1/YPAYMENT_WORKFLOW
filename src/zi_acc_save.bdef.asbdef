@@ -1,0 +1,35 @@
+managed implementation in class zbp_i_acc_save unique;
+strict ( 2 );
+
+define behavior for zi_acc_save //alias <alias_name>
+persistent table ztb_acc_save
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create;
+  update;
+  delete;
+
+//  field ( mandatory : create ) Compcode, Pos, TargBeg, TargEnd;
+//  field ( readonly ) Accountingdocument, Companycode, Fiscalyear;
+  mapping for ztb_acc_save
+  {
+    Acountdocumentheadertext      = acountdocumentheadertext;
+    Amountintransactioncurrency = amountintransactioncurrency;
+    Accountingdocument = accountingdocument;
+    partialpayment = partialpayment;
+    Businessplace = businessplace;
+    Companycode = companycode;
+    Currencyrole = currencyrole;
+    Fiscalyear = fiscalyear;
+    GlAccount = gl_account;
+    Invoicereference = invoicereference;
+    Postingdate = postingdate;
+    Profitcenter = profitcenter;
+    Supplier = supplier;
+    status  = status;
+
+
+  }
+}

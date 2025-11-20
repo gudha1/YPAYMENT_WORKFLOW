@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vendor Payment Non Msme sd'
+define service YVENDOR_PAYMENT_nonmsmesd {
+  expose YVEN_PAY_NON;
+}

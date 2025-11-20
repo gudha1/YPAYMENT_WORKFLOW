@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "FI Payment Workflow"
+  },
+  "ui5AppDetails": {
+    "appId": "zpaymentmsme.zpaymentmsme"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_9913AEAB3E2AB12B2EEFBA83DB3DD390DD322A5F_TM",
+    "semanticObject": "zpayment_msme_App",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_9913AEAB3E2AB12B2EEFBA83DB3DD390DD322A5F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "FI Payment Workflow",
+        "subtitle": "FI"
+      }
+    }
+  ]
+}

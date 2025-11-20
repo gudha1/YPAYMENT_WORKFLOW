@@ -1,0 +1,9 @@
+CLASS zbp_vendorpyemntroot DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF yvendorpyemntroot.
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZBP_VENDORPYEMNTROOT IMPLEMENTATION.
+ENDCLASS.

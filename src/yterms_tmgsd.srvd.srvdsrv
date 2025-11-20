@@ -1,0 +1,4 @@
+@EndUserText.label: 'Payment Terms SD'
+define service YTERMS_TMGSD {
+  expose YTERMS_TMG_T;
+}

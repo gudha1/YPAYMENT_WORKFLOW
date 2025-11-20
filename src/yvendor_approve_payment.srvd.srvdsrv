@@ -1,0 +1,5 @@
+@EndUserText.label: 'VENDOR PAYMENT APPROVE'
+define service YVENDOR_APPROVE_PAYMENT {
+  expose YVENDOR_APPROVE_T;
+  expose YVENDOR_APPROVE_ROOT as yvendor_approve;
+}

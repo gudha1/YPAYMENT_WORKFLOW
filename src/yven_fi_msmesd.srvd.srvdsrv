@@ -1,0 +1,5 @@
+@EndUserText.label: 'Vendor Payment Fi msme SD'
+define service YVEN_FI_MSMESD {
+  expose YVENDOR_PAY_FI_MSME;
+  expose YVENDOR_PAY_FI_MSME_DOWN;
+}

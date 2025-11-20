@@ -1,0 +1,4 @@
+@EndUserText.label: 'account save service'
+define service Zc_acc_save_ser {
+  expose zc_acc_save;
+}

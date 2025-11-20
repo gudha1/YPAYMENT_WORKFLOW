@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SIA6" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SIA6>
+    <MAIN_OBJECT>
+     <NAME>ZNON_MSME_EXT</NAME>
+     <TYPE>SIA6</TYPE>
+     <DESCRIPTION>payment workflow non msme ext</DESCRIPTION>
+     <RESPONSIBLE>CB9980000094</RESPONSIBLE>
+     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <MASTER_SYSTEM>C82</MASTER_SYSTEM>
+     <PACKAGE_REF>
+      <PACKAGE_NAME>YPAYMENT_WORKFLOW</PACKAGE_NAME>
+     </PACKAGE_REF>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </MAIN_OBJECT>
+    <APP_ID>ZNON_MSME_EXT</APP_ID>
+    <APP_TYPE>EXT</APP_TYPE>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+    <UI_APP_ID>ZNON_MSME_UI5R</UI_APP_ID>
+    <SERVICE>
+     <item>
+      <REL_NAME>YVENDOR_PAYMENT_TSB                0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZNON_MSME_EXT</APP_ID>
+      <SRVC_NAME>663B3B6F7CB1C4B40CF6C7251F8022</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZNON_MSME_UI5R</UIAD_SRC>
+      <TEXT>Vendor Payment Table SB</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+     <item>
+      <REL_NAME>YVEN_PAYFI_NONSB                   0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZNON_MSME_EXT</APP_ID>
+      <SRVC_NAME>D282002848297F9539DEF040170099</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZNON_MSME_UI5R</UIAD_SRC>
+      <TEXT>Vendor Payment Fi NON Sb</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+     <item>
+      <REL_NAME>YVEN_PAYFI_NSUMSB                  0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZNON_MSME_EXT</APP_ID>
+      <SRVC_NAME>5F0FCF96CF6C35710008880F780B87</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZNON_MSME_UI5R</UIAD_SRC>
+      <TEXT>Vendor Payment Fi NON sum Sb</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+    </SERVICE>
+    <PUBLISH_STATUS>p</PUBLISH_STATUS>
+   </SIA6>
+  </asx:values>
+ </asx:abap>
+</abapGit>

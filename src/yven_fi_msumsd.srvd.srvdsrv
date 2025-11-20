@@ -1,0 +1,7 @@
+@EndUserText.label: 'Vendor Payment Fi msme sum'
+define service YVEN_FI_MSUMSD {
+  expose YVENDOR_PAY_FI_MSME;
+  expose ZSUPPLIER_SUM1_FOR_MSME_new;
+  expose zsupplier_sum2_FOR_MSME_new;
+  expose zsupplier_sum3_FOR_MSME_new;
+}
